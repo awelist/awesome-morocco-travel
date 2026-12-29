@@ -1,32 +1,29 @@
-# Awesome Morocco Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Morocco Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Transportation](#transportation)
+- [Destinations & Regions](#destinations-regions)
+  - [Marrakech & South](#marrakech-south)
+  - [Fez, Meknes & Imperial North](#fez-meknes-imperial-north)
+  - [Casablanca & Rabat](#casablanca-rabat)
+  - [Chefchaouen & Rif Mountains](#chefchaouen-rif-mountains)
+  - [Sahara Desert & Oases](#sahara-desert-oases)
+- [Safety & Cultural Etiquette](#safety-cultural-etiquette)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in Morocco, covering official tourism boards, rail transport, imperial cities, desert excursions, and cultural guides.
 
 Morocco is a captivating North African destination blending historic imperial cities, Atlas mountain ranges, and Sahara desert landscapes with rich Moorish heritage and Atlantic coasts. This list is intended for independent travelers, cultural explorers, desert trekkers, and architectural historians.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Transportation](#transportation)
-- [Destinations & Regions](#destinations--regions)
-  - [Marrakech & South](#marrakech--south)
-  - [Fez, Meknes & Imperial North](#fez-meknes--imperial-north)
-  - [Casablanca & Rabat](#casablanca--rabat)
-  - [Chefchaouen & Rif Mountains](#chefchaouen--rif-mountains)
-  - [Sahara Desert & Oases](#sahara-desert--oases)
-- [Safety & Cultural Etiquette](#safety--cultural-etiquette)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -105,7 +102,7 @@ Practical advice on emergency contacts, bargaining customs, local clothing norms
 - [awesome-mexico-travel](https://github.com/awelist/awesome-mexico-travel)
 - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
